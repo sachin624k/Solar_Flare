@@ -1,0 +1,57 @@
+# =====================
+# Python
+# =====================
+
+__pycache__/
+*.pyc
+
+
+# =====================
+# Virtual Environment
+# =====================
+
+venv/
+.env
+
+
+# =====================
+# Data Files
+# =====================
+
+data/raw/*
+data/processed/*
+
+
+# keep folder structure
+
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+
+# =====================
+# Models
+# =====================
+
+models/*.pkl
+models/*.joblib
+
+
+# =====================
+# Jupyter
+# =====================
+
+.ipynb_checkpoints/
+
+
+# =====================
+# Mac
+# =====================
+
+.DS_Store
+
+
+# =====================
+# VS Code
+# =====================
+
+.vscode/
