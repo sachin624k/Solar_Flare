@@ -1,4 +1,5 @@
 from src.nowcasting.detector import detect_flare
+from src.forecasting.predictor import predict_flare
 
 def start_solarguard():
 
@@ -16,6 +17,9 @@ def start_solarguard():
 
     # run nowcasting engine
     report = detect_flare()
+
+    # run AI forecasting engine
+    forecast = predict_flare()
 
     print(
         "\n DATA SOURCE:"
@@ -71,6 +75,30 @@ def start_solarguard():
 
     print(
         report["recommendation"]
+    )
+
+    print(
+        "AI FLARE FORECAST:"
+    )
+
+    print(
+        "Next 30 minute flare probability:"
+    )
+
+    print(
+        str(
+            forecast["flare_probability"]
+        )
+        +
+        "%"
+    )
+
+    print(
+        "\nAI Prediction:"
+    )
+
+    print(
+        forecast["forecast"]
     )
 
     print(
