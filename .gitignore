@@ -4,6 +4,8 @@
 
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
 
 # =====================
@@ -11,29 +13,36 @@ __pycache__/
 # =====================
 
 venv/
+.venv/
+
+
+# =====================
+# Environment Variables
+# =====================
+
 .env
 
 
 # =====================
-# Data Files
+# Mission Data Files
 # =====================
 
+# Ignore downloaded large datasets
 data/raw/*
 data/processed/*
 
-
-# keep folder structure
-
+# Keep directory structure
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
 
 # =====================
-# Models
+# ML Models
 # =====================
 
 models/*.pkl
 models/*.joblib
+models/*.h5
 
 
 # =====================
@@ -44,7 +53,7 @@ models/*.joblib
 
 
 # =====================
-# Mac
+# Mac OS
 # =====================
 
 .DS_Store
